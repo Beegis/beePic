@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200"><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="100" y1="100" x2="100" y2="5"><stop offset="0" stop-color="#1f6feb" stop-opacity="0.9"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></linearGradient></defs><path d="M100 100 L60.65 5 L139.35 5 Z" fill="url(#g)"/><path d="M60.65 5 L100 100 L139.35 5" fill="none" stroke="#1f6feb" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/></svg>
