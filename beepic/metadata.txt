@@ -1,0 +1,12 @@
+[general]
+name=beePic
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+description=Georeferenced photos in a point layer: EXIF, GPX date/time synchronization, manual insertion, table and PDF photobook
+about=beePic creates a point layer to insert photographs into a GIS project. Option 1: photos with EXIF georeferencing. Option 2: date/time synchronization with a GPX track (optionally imported into a project GPX folder and GPX layer). Option 3: insertion with the cursor, with azimuth, dip, author and a colored cone. Show photo, eraser, editable table with thumbnails (lasso selection) and PDF photobook creation.
+version=2.0.0
+author=Mauro De Donatis
+email=your.email@example.com
+icon=icon.svg
+tags=photo,exif,gpx,georeferencing,field
+experimental=True
