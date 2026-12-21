@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "beePic: Georeferenced field photographs in QGIS (BeeGis QGIS plugin)"
+type: software
+authors:
+  - family-names: "De Donatis"
+    given-names: "Mauro"
+    affiliation: "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
+version: "2.0.0"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Beegis/beePic"
+url: "https://beegis.it"
+abstract: "beePic creates a point layer for field photographs: photos can be placed from their EXIF position, synchronised by date and time with a GPX track, or added by clicking on the map with azimuth, dip and a coloured view cone. It includes an editable table with thumbnails (lasso selection) and a PDF photobook."
+keywords:
+  - "geology"
+  - "photographs"
+  - "EXIF"
+  - "GPX"
+  - "georeferencing"
+  - "field mapping"
+  - "QGIS plugin"
