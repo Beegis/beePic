@@ -6,7 +6,7 @@ authors:
   - family-names: "De Donatis"
     given-names: "Mauro"
     affiliation: "Department of Pure and Applied Sciences (DiSPeA), University of Urbino Carlo Bo, Italy"
-version: "2.0.0"
+version: "2.0.1"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/Beegis/beePic"
 url: "https://beegis.it"

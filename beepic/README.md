@@ -16,3 +16,5 @@ Notes: JPEG photos (.jpg/.jpeg) are read. Save the project before creating the l
 Version 2.0.0: the whole interface, folders, field names and values are now in English.
 Layers made with earlier versions (Italian field names such as `titolo`, `fonte`, `colore`) are renamed
 automatically when the project is opened or a beePic tool is used; save the project afterwards.
+
+Version 2.0.1: plugin information only (author e-mail, repository, tracker and homepage); no change to the code.
