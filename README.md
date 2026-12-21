@@ -9,7 +9,7 @@ beePic creates a point layer for field photographs: photos can be placed from th
 - Windows, macOS or Linux; a tablet PC with GPS is recommended in the field
 
 ## Installation
-1. Download `beePic-2.0.0.zip` from the [Releases](https://github.com/Beegis/beePic/releases) page (or from [beegis.it](https://beegis.it)).
+1. Download `beePic-2.0.1.zip` from the [Releases](https://github.com/Beegis/beePic/releases) page (or from [beegis.it](https://beegis.it)).
 2. In QGIS: *Plugins > Manage and Install Plugins > Install from ZIP*, choose the file and press *Install Plugin*.
 3. Save the QGIS project (.qgz) before using the plugin: the data are written in folders next to the project file.
 
